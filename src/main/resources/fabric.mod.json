@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "alanmodu",
+  "version": "1.0.0",
+  "name": "Alan Genişletme",
+  "description": "V tuşuyla görsel alan genişletme efekti ve uçuşan şarkı sözleri.",
+  "environment": "client",
+  "entrypoints": { "client": ["alanmodu.AlanModu"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "fabric-api": "*", "java": ">=21" }
+}
